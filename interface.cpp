@@ -809,7 +809,6 @@ void Messages(const char* input) {
         
     }
 
-    Render::SendToDiscordAsync(input);
 }
 
 inline bool autoScroll = true;
