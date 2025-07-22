@@ -33,7 +33,4 @@ namespace Render {
 	auto AddMessage(const std::string& text) -> void;
 	auto Log() -> void;
 
-	void send_to_discord(const std::string& message);
-
-  void SendToDiscordAsync(const std::string& message);
 }
