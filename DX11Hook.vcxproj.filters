@@ -1,0 +1,263 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Resource Files\Hook">
+      <UniqueIdentifier>{1a9026a8-4acc-4ccd-acaa-46d40a8bd898}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\External">
+      <UniqueIdentifier>{c638f887-7be4-4423-a8cb-fc3217e0815e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\External\MinHook">
+      <UniqueIdentifier>{56f19d6c-5e2d-4215-9232-43080fac8601}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\External\ImGui">
+      <UniqueIdentifier>{66881821-e9b7-4274-83fe-4c20137fa1d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Hook\directx">
+      <UniqueIdentifier>{74b7f30d-bb98-4519-80b9-939c9f64d5e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Hook\directx\Render">
+      <UniqueIdentifier>{67f4c53b-d23a-4833-bb0c-e67cff594f35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine">
+      <UniqueIdentifier>{57147ffe-26ca-447e-8297-61d74335db90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine\Scimitar">
+      <UniqueIdentifier>{fdf86bba-4afc-43c2-b84e-f9c5290e848f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Core">
+      <UniqueIdentifier>{478b5e79-bcb7-4551-b49d-0d393054593e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Core\Math">
+      <UniqueIdentifier>{6861c61c-b7b0-42d8-9c7c-acfab705e55e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Core\Utils">
+      <UniqueIdentifier>{f49551a6-0364-4a27-9d76-740591653f56}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Core\Utils\SpoofCall">
+      <UniqueIdentifier>{e4b9169a-25be-4704-9eb2-19896132d931}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\BlindEye">
+      <UniqueIdentifier>{c2b0f1ab-1297-4ef4-882e-969048714e82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\BlindEye\Rainbow Six Siege">
+      <UniqueIdentifier>{f66aa370-2a53-48da-929c-f2cab91fc3ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\BlindEye\Hooks">
+      <UniqueIdentifier>{9b0f363b-cb69-4848-8061-460e3dfba498}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\BlindEye\Hooks\fn">
+      <UniqueIdentifier>{113ee252-d968-4ba0-887a-b54edb541632}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Hook\directx\Render\UI">
+      <UniqueIdentifier>{607224af-466d-4ed1-9b1b-88d2bcc0f1ed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Hook\directx\Font">
+      <UniqueIdentifier>{a9ab618c-eb01-4069-81fa-088efeda1a28}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Core\Utils\SpoofCall\asm">
+      <UniqueIdentifier>{c9a7fa77-621e-494b-93e3-bf5d64936686}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\BlindEye\Auth">
+      <UniqueIdentifier>{309fa45b-e4c6-4219-a88b-7f411b4a48d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\BlindEye\Rainbow Six Siege\auto_updater">
+      <UniqueIdentifier>{3b61bbb3-0cd7-4a37-9e31-c7dc3c631030}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\BlindEye\Config">
+      <UniqueIdentifier>{22d12df6-9d9b-415b-a85b-d0189538e138}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>Resource Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui.cpp">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_impl_dx11.cpp">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_impl_win32.cpp">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_draw.cpp">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_demo.cpp">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_tables.cpp">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_widgets.cpp">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="d3d11hook.cpp">
+      <Filter>Resource Files\Hook\directx</Filter>
+    </ClCompile>
+    <ClCompile Include="engine.cpp">
+      <Filter>Header Files\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="visuals_renderables.cpp">
+      <Filter>Header Files\BlindEye\Rainbow Six Siege</Filter>
+    </ClCompile>
+    <ClCompile Include="anti_aim.cpp">
+      <Filter>Header Files\BlindEye\Hooks\fn</Filter>
+    </ClCompile>
+    <ClCompile Include="compute_value.cpp">
+      <Filter>Header Files\BlindEye\Hooks\fn</Filter>
+    </ClCompile>
+    <ClCompile Include="rage_bot.cpp">
+      <Filter>Header Files\BlindEye\Rainbow Six Siege</Filter>
+    </ClCompile>
+    <ClCompile Include="run_and_shoot.cpp">
+      <Filter>Header Files\BlindEye\Rainbow Six Siege</Filter>
+    </ClCompile>
+    <ClCompile Include="interface.cpp">
+      <Filter>Resource Files\Hook\directx\Render\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Render.cpp">
+      <Filter>Resource Files\Hook\directx\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="camera_fx.cpp">
+      <Filter>Header Files\BlindEye\Rainbow Six Siege</Filter>
+    </ClCompile>
+    <ClCompile Include="gadget_renderables.cpp">
+      <Filter>Header Files\BlindEye\Rainbow Six Siege</Filter>
+    </ClCompile>
+    <ClCompile Include="drone_fly.cpp">
+      <Filter>Header Files\BlindEye\Rainbow Six Siege</Filter>
+    </ClCompile>
+    <ClCompile Include="no_clip.cpp">
+      <Filter>Header Files\BlindEye\Rainbow Six Siege</Filter>
+    </ClCompile>
+    <ClCompile Include="force_movement.cpp">
+      <Filter>Header Files\BlindEye\Rainbow Six Siege</Filter>
+    </ClCompile>
+    <ClCompile Include="display_options.cpp">
+      <Filter>Header Files\BlindEye\Rainbow Six Siege</Filter>
+    </ClCompile>
+    <ClCompile Include="long_melee.cpp">
+      <Filter>Header Files\BlindEye\Rainbow Six Siege</Filter>
+    </ClCompile>
+    <ClCompile Include="health_log.cpp">
+      <Filter>Header Files\BlindEye\Rainbow Six Siege</Filter>
+    </ClCompile>
+    <ClCompile Include="chat_spammer.cpp">
+      <Filter>Header Files\BlindEye\Rainbow Six Siege</Filter>
+    </ClCompile>
+    <ClCompile Include="self_revive.cpp">
+      <Filter>Header Files\BlindEye\Rainbow Six Siege</Filter>
+    </ClCompile>
+    <ClCompile Include="active_penalties.cpp">
+      <Filter>Header Files\BlindEye\Hooks\fn</Filter>
+    </ClCompile>
+    <ClCompile Include="binary_checksum_response.cpp">
+      <Filter>Header Files\BlindEye\Hooks\fn</Filter>
+    </ClCompile>
+    <ClCompile Include="send_impl.cpp">
+      <Filter>Header Files\BlindEye\Hooks\fn</Filter>
+    </ClCompile>
+    <ClCompile Include="hooks.hpp">
+      <Filter>Header Files\BlindEye\Hooks</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ImGui\imgui.h">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui_impl_dx11.h">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui_impl_win32.h">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imconfig.h">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui_internal.h">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imstb_truetype.h">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imstb_textedit.h">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imstb_rectpack.h">
+      <Filter>Resource Files\External\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="MinHook\MinHook.h">
+      <Filter>Resource Files\External\MinHook</Filter>
+    </ClInclude>
+    <ClInclude Include="d3d11hook.hpp">
+      <Filter>Resource Files\Hook\directx</Filter>
+    </ClInclude>
+    <ClInclude Include="scimitar.hpp">
+      <Filter>Header Files\Engine\Scimitar</Filter>
+    </ClInclude>
+    <ClInclude Include="engine.hpp">
+      <Filter>Header Files\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="crc_32.hpp">
+      <Filter>Header Files\Core\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="havok_math.hpp">
+      <Filter>Header Files\Core\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="SpoofCall\spoof_call.hpp">
+      <Filter>Header Files\Core\Utils\SpoofCall</Filter>
+    </ClInclude>
+    <ClInclude Include="ida_defs.hpp">
+      <Filter>Header Files\Core\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils.hpp">
+      <Filter>Header Files\Core\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="xorstr.hpp">
+      <Filter>Header Files\Core\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="BlindEye.hpp">
+      <Filter>Header Files\BlindEye</Filter>
+    </ClInclude>
+    <ClInclude Include="Render.hpp">
+      <Filter>Resource Files\Hook\directx\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Font\operator_icons.h">
+      <Filter>Resource Files\Hook\directx\Font</Filter>
+    </ClInclude>
+    <ClInclude Include="config.hpp">
+      <Filter>Resource Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Font\gadget_icons.h">
+      <Filter>Resource Files\Hook\directx\Font</Filter>
+    </ClInclude>
+    <ClInclude Include="interface.hpp">
+      <Filter>Resource Files\Hook\directx\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="ubiservices.hpp">
+      <Filter>Header Files\Core\Utils</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="SpoofCall\spoof.asm">
+      <Filter>Header Files\Core\Utils\SpoofCall\asm</Filter>
+    </MASM>
+    <MASM Include="vmprotect.asm">
+      <Filter>Header Files\Core\Utils\SpoofCall\asm</Filter>
+    </MASM>
+  </ItemGroup>
+</Project>
